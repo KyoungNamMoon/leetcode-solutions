@@ -52,9 +52,9 @@ Explanation: The absolute difference between the first and last element must be 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 74 ms (beats 52.29%)  
-**Memory:** 89.3 MB (beats 94.22%)  
-**Submitted:** 2026-12-13T03:10:42.274Z  
+**Runtime:** 77 ms (beats 36.39%)  
+**Memory:** 89.1 MB (beats 96.63%)  
+**Submitted:** 2026-12-13T03:14:23.543Z  
 
 ```java
 class Solution {
@@ -81,6 +81,7 @@ class Solution {
 
         //(1) There might be multiful of same number but I find search for a number that matches with the k 
         //I only find the first number. I can't think the solution for this problem.
+        //Solution은 j 기준으면 뒤를 보면서 i 을 찾음 그리고 prefix[i]의 최소값을 저장함 이러면 여러번나와도 상관없음. 
 
     }
 }
