@@ -17,8 +17,7 @@ class Solution {
             while (tIndex < n && target.charAt(tIndex) == '_') {
                 tIndex++;
             }
-            if ((tIndex == n && sIndex < n) || (sIndex == n && tIndex < n)) return false;
-            if (tIndex == n && sIndex == n) break;
+             if (sIndex == n || tIndex == n) return sIndex == tIndex;
             char sCurrent = start.charAt(sIndex);
             char tCurrent = target.charAt(tIndex);
             if (sCurrent != tCurrent) return false;
