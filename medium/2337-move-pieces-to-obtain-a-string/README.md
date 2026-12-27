@@ -58,8 +58,8 @@ Explanation: The piece in the string start can move only to the right, so it is 
 
 **Language:** Java  
 **Runtime:** 13 ms (beats 94.74%)  
-**Memory:** 47.4 MB (beats 59.45%)  
-**Submitted:** 2026-12-27T19:33:02.961Z  
+**Memory:** 47.3 MB (beats 58.65%)  
+**Submitted:** 2026-12-27T19:34:15.760Z  
 
 ```java
 class Solution {
@@ -81,8 +81,7 @@ class Solution {
             while (tIndex < n && target.charAt(tIndex) == '_') {
                 tIndex++;
             }
-            if ((tIndex == n && sIndex < n) || (sIndex == n && tIndex < n)) return false;
-            if (tIndex == n && sIndex == n) break;
+             if (sIndex == n || tIndex == n) return sIndex == tIndex;
             char sCurrent = start.charAt(sIndex);
             char tCurrent = target.charAt(tIndex);
             if (sCurrent != tCurrent) return false;
